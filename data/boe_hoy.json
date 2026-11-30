@@ -1,8 +1,204 @@
 {
-  "fecha": "2026-11-29",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "fecha": "2026-11-30",
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Gipuzkoa",
+      "ente": "Donostia/San Sebastián",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a Medio/a (Igualdad)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "7 plazas de Arquitecto/a Técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Médico/a de Empresa",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25138"
+    },
+    {
+      "provincia": "Gipuzkoa",
+      "ente": "Donostia/San Sebastián",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a Medio/a (Promoción Social y Educación)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a Medio/a especializado/a en Mantenimiento y Servicios Urbanos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a Medio/a (Salud y Medio Ambiente)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Técnico/a Medio/a (Educador/a Social)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25139"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "Alcobendas",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Diplomado/a Universitario/a en Enfermería (DUE)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25140"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consejo Insular de Mallorca, Instituto Mallorquín de Asuntos Sociales",
+      "plazas": [
+        {
+          "puesto": "7 plazas de Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25141"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Sagunt/Sagunto",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Técnico/a Superior de Mantenimiento",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25142"
+    },
+    {
+      "provincia": "Badajoz",
+      "ente": "San Vicente de Alcántara",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Agente de la Policia Local",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25143"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Riola",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25144"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consell",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25145"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Berga",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Gestión Administrativa",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25146"
+    },
+    {
+      "provincia": "A Coruña",
+      "ente": "Oleiros",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25147"
+    },
+    {
+      "provincia": "Sevilla",
+      "ente": "El Viso del Alcor",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a Administración General",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Utiel",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Dinamizador/a de Juventud",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25149"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Palma",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Auxiliar de Archivo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25152"
+    },
+    {
+      "provincia": "León",
+      "ente": "Villaquilambre",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Encargado/a General de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25153"
+    }
+  ],
   "araba": {
-    "estado": "sin_boletin"
+    "estado": "publicado",
+    "numero": 138,
+    "convocatorias": 0
   }
 }
