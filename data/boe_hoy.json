@@ -1,122 +1,244 @@
 {
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "estado": "publicado",
   "convocatorias": [
     {
-      "provincia": "Burgos",
-      "ente": "Miranda de Ebro",
+      "provincia": "Teruel",
+      "ente": "Comarca del Bajo Aragón",
       "plazas": [
         {
-          "puesto": "1 plaza de Ingeniero/a Técnico/a de Parques y Jardines",
+          "puesto": "1 plaza de Educador/a social de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25306"
+    },
+    {
+      "provincia": "Teruel",
+      "ente": "Comarca del Bajo Aragón",
+      "plazas": [
+        {
+          "puesto": "2 plazas de auxilar de ayuda a domicilio de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25307"
+    },
+    {
+      "provincia": "Cáceres",
+      "ente": "Navalmoral de la Mata",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Administrativo/a",
           "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25256"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25308"
     },
     {
-      "provincia": "Lleida",
-      "ente": "Consell Comarcal del Segrià",
+      "provincia": "Tarragona",
+      "ente": "Consejo Comarcal Alt Camp",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a auxiliar de informática",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25309"
+    },
+    {
+      "provincia": "Cantabria",
+      "ente": "Cabezón de Liébana",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar Administrativo/a de apoyo a la Alcaldía y a la Secretaría Intervención, Padrón, Registro Civil, Punto de Información Catastral y tramitación de subvenciones",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25310"
+    },
+    {
+      "provincia": "Granada",
+      "ente": "Loja",
       "plazas": [
         {
           "puesto": "1 plaza de Arquitecto/a Técnico/a",
           "sistema": "concurso-oposición",
           "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a Jurista de los Servicios Sociales",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25257"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25312"
     },
     {
-      "provincia": "Gipuzkoa",
-      "ente": "Ordizia",
+      "provincia": "Madrid",
+      "ente": "Velilla de San Antonio",
       "plazas": [
         {
-          "puesto": "1 plaza de Encargado/a Electricista",
+          "puesto": "1 plaza de Agente de Desarrollo Local",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25258"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25313"
+    },
+    {
+      "provincia": "Cáceres",
+      "ente": "Navalmoral de la Mata",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Trabajador/a Social",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25314"
+    },
+    {
+      "provincia": "Bizkaia",
+      "ente": "Barakaldo",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Traductor/a de Euskera",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25316"
+    },
+    {
+      "provincia": "Almería",
+      "ente": "Balanegra",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Operarios/as de servicios multiples de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Operarios/as de limpieza viaria de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25317"
+    },
+    {
+      "provincia": "Ciudad Real",
+      "ente": "Alcolea de Calatrava",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Coordinador/a Técnico/a de la Universidad Popular, Digitalización y Soporte Informático",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25318"
+    },
+    {
+      "provincia": "A Coruña",
+      "ente": "Carballo",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a Técnico",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25319"
     },
     {
       "provincia": "Castellón",
-      "ente": "Moncofa",
+      "ente": "Vall d'Alba",
       "plazas": [
         {
-          "puesto": "5 plazas de Auxiliar administrativo/a",
+          "puesto": "1 plaza de auxiliar administrativo/a",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25260"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25321"
+    },
+    {
+      "provincia": "Cantabria",
+      "ente": "Santoña",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a Municipal",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25322"
     },
     {
       "provincia": "Barcelona",
-      "ente": "Gironella",
+      "ente": "Llinars del Vallès",
       "plazas": [
         {
-          "puesto": "1 plaza de Agente Cívico/a responsable de la zona roja",
+          "puesto": "1 plaza de Auxiliar de servicios de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25261"
-    },
-    {
-      "provincia": "Tarragona",
-      "ente": "Tivenys",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Auxiliar Administrativo/va",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25262"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25324"
     },
     {
       "provincia": "Barcelona",
-      "ente": "Gelida",
+      "ente": "Sant Esteve Sesrovires",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de administración especial letrado/a",
+          "puesto": "3 plazas de Agentes de Policía Local",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25266"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25325"
     },
     {
-      "provincia": "Huelva",
-      "ente": "Higuera de la Sierra",
+      "provincia": "Bizkaia",
+      "ente": "Valle de Trápaga-Trapagaran",
       "plazas": [
         {
-          "puesto": "1 plaza de Auxiliar Administrativo/a",
+          "puesto": "1 plaza de Auxiliar Administrativo/a de Registro de Entrada y Servicios Generales",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25267"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25326"
     },
     {
-      "provincia": "Barcelona",
-      "ente": "Vic",
+      "provincia": "Santa Cruz de Tenerife",
+      "ente": "Santa Cruz de La Palma",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de protección civil",
+          "puesto": "1 plaza de Dinamizador/a Bibliotecas de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25268"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25327"
+    },
+    {
+      "provincia": "Málaga",
+      "ente": "Mijas",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Patrimonio Histórico",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25329"
     }
   ],
   "araba": {
-    "estado": "sin_boletin"
+    "estado": "publicado",
+    "numero": 139,
+    "convocatorias": 0
   }
 }
