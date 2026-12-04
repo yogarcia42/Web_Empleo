@@ -1,151 +1,173 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "estado": "publicado",
   "convocatorias": [
     {
       "provincia": "Alicante",
-      "ente": "Calp",
+      "ente": "Alacant/Alicante",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de Participación Ciudadana",
+          "puesto": "1 plaza de Letrado/a Asesor/a Jurídico/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Oficial/a de Talleres",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Ayudante de Talleres",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "3 plazas de Oficial/a de Vías Públicas y Obras",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25516"
+    },
+    {
+      "provincia": "Guadalajara",
+      "ente": "Alcolea del Pinar",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Oficial de segunda de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25414"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25517"
+    },
+    {
+      "provincia": "Castellón",
+      "ente": "Benicarló",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25518"
     },
     {
       "provincia": "Murcia",
       "ente": "Cartagena",
       "plazas": [
         {
-          "puesto": "6 plazas de Arquitecto/a Técnico/a",
+          "puesto": "2 plazas de Ingeniero/a de Caminos",
           "sistema": "concurso-oposición",
           "turno": "libre"
         },
         {
-          "puesto": "1 plaza de Ingeniero/a Técnico/a de Obras Públicas",
+          "puesto": "5 plazas de Ingeniero/a Técnico/a Industrial",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25420"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25519"
     },
     {
-      "provincia": "Granada",
-      "ente": "Almuñécar",
+      "provincia": "Valladolid",
+      "ente": "Pedrajas de San Esteban",
       "plazas": [
         {
-          "puesto": "1 plaza de Trabajador/a Social",
+          "puesto": "1 plaza de Oficial de servicios multiples albañil de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25422"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25520"
     },
     {
-      "provincia": "Castellón",
-      "ente": "Betxí",
+      "provincia": "Barcelona",
+      "ente": "Canet de Mar",
       "plazas": [
         {
-          "puesto": "1 plaza de Ordenanza-Conserje",
+          "puesto": "1 plaza de Técnico/a auxiliar de archivo de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25423"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25521"
     },
     {
-      "provincia": "Cuenca",
-      "ente": "Casas de los Pinos",
+      "provincia": "Islas Baleares",
+      "ente": "Alcúdia",
       "plazas": [
         {
-          "puesto": "2 plazas de Auxiliar Administrativo/a",
+          "puesto": "3 plazas de Trabajador/a Social",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25522"
+    },
+    {
+      "provincia": "Badajoz",
+      "ente": "Don Benito",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Agente de la Policía Local",
           "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25424"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25523"
     },
     {
-      "provincia": "Madrid",
-      "ente": "Alcobendas",
+      "provincia": "Badajoz",
+      "ente": "Don Benito",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a Medio de Administración Especial",
-          "sistema": "oposición",
+          "puesto": "3 plazas de Administrativo/a para los Servicios de Intervención y Tesorería",
+          "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25425"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25524"
     },
     {
-      "provincia": "Girona",
-      "ente": "Castell d'Aro, Platja d'Aro i s'Agaró",
+      "provincia": "Valencia",
+      "ente": "Alzira",
       "plazas": [
         {
-          "puesto": "2 plazas de Integrador/a social de la plantilla de personal laboral fijo",
+          "puesto": "3 plazas de Trabajador/a Social",
           "sistema": "concurso-oposición",
           "turno": "libre"
         },
         {
-          "puesto": "1 plaza de Auxiliar",
+          "puesto": "1 plaza de Oficial/a Primera Obrero/a de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25426"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25525"
     },
     {
-      "provincia": "Málaga",
-      "ente": "Cártama",
+      "provincia": "Almería",
+      "ente": "Serón",
       "plazas": [
         {
-          "puesto": "1 plaza de Ingeniero/a Técnico/a Industrial, especialidad en Electricidad",
+          "puesto": "1 plaza de Auxiliar Administrativo/a",
           "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25427"
-    },
-    {
-      "provincia": "Burgos",
-      "ente": "Villalbilla de Burgos",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Ordenanza de Cultura de la plantilla de personal laboral fijo",
-          "sistema": "concurso",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25428"
-    },
-    {
-      "provincia": "Jaén",
-      "ente": "Bedmar y Garcíez",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Policía Local",
-          "sistema": "oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25429"
-    },
-    {
-      "provincia": "Albacete",
-      "ente": "Hellín",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Técnico/a gestión",
-          "sistema": "oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25431"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25526"
     }
   ],
   "araba": {
-    "estado": "sin_boletin"
+    "estado": "publicado",
+    "numero": 140,
+    "convocatorias": 0
   }
 }
