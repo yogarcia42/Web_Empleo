@@ -1,7 +1,182 @@
 {
   "fecha": "2026-12-05",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Ciudad Real",
+      "ente": "Almodóvar del Campo",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a psicólogo/a del Área Psicológica del Centro de la Mujer a tiempo parcial de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25594"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Manises",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a medio de Gestión Cultural",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25596"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Consejo Insular de Gran Canaria",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Capataz de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25597"
+    },
+    {
+      "provincia": "Alicante",
+      "ente": "Sant Joan d'Alacant",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Ingeniero/a Técnico/a de Obras Públicas",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25598"
+    },
+    {
+      "provincia": "Toledo",
+      "ente": "Malpica de Tajo",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Jardinero/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25599"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consejo Insular de Eivissa",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Geriatra de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Auxiliar de Servicios Sociales de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Inspector/a de Transportes",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a Medio/a de Cultura",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25602"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Oliva",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Ingeniero/a Técnico/a de Medio Ambiente",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25603"
+    },
+    {
+      "provincia": "Girona",
+      "ente": "Palafrugell",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Profesor/a de Educación Infantil Director/a de Guardería",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25604"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consejo Insular de Formentera",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a de Discapacidades",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "10 plazas de Limpiador/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25605"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Campos",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Operario/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25606"
+    },
+    {
+      "provincia": "Gipuzkoa",
+      "ente": "Beasain",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Profesor/a de Euskaltegi de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25609"
+    },
+    {
+      "provincia": "Girona",
+      "ente": "Palafrugell",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/ a superior de Deportes",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25610"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
