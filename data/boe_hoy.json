@@ -1,49 +1,22 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "estado": "publicado",
   "convocatorias": [
     {
-      "provincia": "Barcelona",
-      "ente": "Esparreguera",
+      "provincia": "Jaén",
+      "ente": "Arjona",
       "plazas": [
         {
-          "puesto": "4 plazas de Auxiliar de gestión",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Asesor/a Jurídico/a del ámbito de servicio a las personas",
+          "puesto": "1 plaza de Psicólogo/a de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25768"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25857"
     },
     {
-      "provincia": "Las Palmas",
-      "ente": "Cabildo Insular de Gran Canaria",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Arquitecto/a",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Arquitecto/a Técnico/a",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Ingeniero/a de caminos, canales y puertos",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25769"
-    },
-    {
-      "provincia": "Valencia",
-      "ente": "Bocairent",
+      "provincia": "A Coruña",
+      "ente": "A Laracha",
       "plazas": [
         {
           "puesto": "2 plazas de Auxiliar administrativo/a",
@@ -51,76 +24,208 @@
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25770"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25859"
     },
     {
-      "provincia": "Sevilla",
-      "ente": "Lora del Río",
+      "provincia": "Asturias",
+      "ente": "Oviedo",
       "plazas": [
         {
-          "puesto": "3 plazas de Peón/a de Limpieza Viaria de la plantilla de personal laboral fijo",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772"
-    },
-    {
-      "provincia": "Valencia",
-      "ente": "Potries",
-      "plazas": [
-        {
-          "puesto": "2 plazas de Operario/a de limpieza viaria y recogida residuos de la plantilla de personal laboral fijo",
+          "puesto": "6 plazas de Técnico/a de Administración General",
           "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25773"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25861"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad Islantilla",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Ordenanza/Auxiliar Administrativo de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25862"
+    },
+    {
+      "provincia": "Castellón",
+      "ente": "Cabanes",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Auxiliar Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25863"
     },
     {
       "provincia": "Barcelona",
-      "ente": "Sant Feliu de Llobregat",
+      "ente": "Calella",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de emergencias y resiliencia urbana",
+          "puesto": "2 plazas de Trabajador/a social de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25865"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "San Fernando de Henares",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Educador/a Infantil",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25866"
+    },
+    {
+      "provincia": "Almería",
+      "ente": "Alcolea",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Educador/a de Escuela Infantil de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25867"
+    },
+    {
+      "provincia": "Castellón",
+      "ente": "Borriana/Burriana",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Monitor/a de centro taller",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25868"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Sagunt/Sagunto",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a en Prevención de Riesgos Laborales",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25869"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad Islantilla",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Jefatura de Unidad Administrativa",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25870"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Campos",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Trabajador/a social",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25871"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad Islantilla",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Superior de Música. de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25872"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "San Sebastián de los Reyes",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a Superior de Medio Ambiente",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25873"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "Bustarviejo",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Limpiador/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25874"
+    },
+    {
+      "provincia": "Granada",
+      "ente": "Almuñécar",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial de primera de Jardinería de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25875"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "València",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Auditor/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25877"
+    },
+    {
+      "provincia": "Toledo",
+      "ente": "Quintanar de la Orden",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Operario/a de limpieza de edificios municipales de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         },
         {
-          "puesto": "4 plazas de Educador/a Escuela Infantil de la plantilla de personal laboral fijo",
+          "puesto": "1 plaza de Monitor/a de gimnasia para personas mayores de la plantilla de personal laboral fijo-discontinuo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25775"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25878"
     },
     {
-      "provincia": "Alicante",
-      "ente": "Elda, Instituto Municipal de Servicios Sociales de Elda",
-      "plazas": [
-        {
-          "puesto": "2 plazas de Promotor/a de Igualdad de Género",
-          "sistema": "oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25776"
-    },
-    {
-      "provincia": "Madrid",
-      "ente": "Rivas-Vaciamadrid",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Periodista",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25777"
-    },
-    {
-      "provincia": "Santa Cruz de Tenerife",
-      "ente": "Los Silos",
+      "provincia": "Lleida",
+      "ente": "Menàrguens",
       "plazas": [
         {
           "puesto": "1 plaza de Técnico/a de Administración General",
@@ -128,165 +233,65 @@
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25778"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25879"
     },
     {
-      "provincia": "Madrid",
-      "ente": "Parla",
+      "provincia": "Las Palmas",
+      "ente": "Cabildo Insular de Gran Canaria",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de Educación de la plantilla de personal laboral fijo",
+          "puesto": "1 plaza de Gestor/a Cultural de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Auxiliar de Biblioteca de la plantilla de personal laboral fijo",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25779"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25880"
     },
     {
-      "provincia": "Huelva",
-      "ente": "Almonaster la Real",
+      "provincia": "Islas Baleares",
+      "ente": "Sa Pobla",
       "plazas": [
         {
-          "puesto": "1 plaza de Fontanero/a, Sepulturero/a y Servicios Múltiples de la plantilla de personal laboral fijo",
-          "sistema": "concurso",
+          "puesto": "3 plazas de Policia local",
+          "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25782"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25881"
     },
     {
-      "provincia": "Huelva",
-      "ente": "Almonaster la Real",
+      "provincia": "Sevilla",
+      "ente": "El Coronil",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a de Taller de Automoción y Mantenimiento conductor/a de la plantilla de personal laboral fijo",
-          "sistema": "concurso",
+          "puesto": "1 plaza de Administrativo/a del área de Intervención",
+          "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25783"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882"
     },
     {
-      "provincia": "Córdoba",
-      "ente": "Posadas",
+      "provincia": "Toledo",
+      "ente": "Ontígola",
       "plazas": [
         {
-          "puesto": "1 plaza de Operario/a de Máquina Barredora de la plantilla de personal laboral fijo",
+          "puesto": "1 plaza de Ingeniero/a de Caminos, Canales y Puertos",
           "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25784"
-    },
-    {
-      "provincia": "Barcelona",
-      "ente": "Manresa",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Técnico/a de administración general",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a superior arquitecto/a",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a de grado medio de gestión",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a de grado medio de gestión especializada",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a de grado medio Educador/a Social",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a especialista integrador/a social",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "5 plazas de Administrativos/as",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "4 plazas de Técnicos/as especialistas de biblioteca",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25785"
-    },
-    {
-      "provincia": "Barcelona",
-      "ente": "Gironella",
-      "plazas": [
-        {
-          "puesto": "3 plazas de Agente Local",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25786"
-    },
-    {
-      "provincia": "Ciudad Real",
-      "ente": "Puebla de Don Rodrigo",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Guarda Rural de la plantilla de personal laboral fijo",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25787"
-    },
-    {
-      "provincia": "Zamora",
-      "ente": "Villaralbo",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Administrativo/a",
-          "sistema": "oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25788"
-    },
-    {
-      "provincia": "Huelva",
-      "ente": "Almonaster la Real",
-      "plazas": [
-        {
-          "puesto": "1 plaza de Técnico/a en Electricidad y Automatismos Conductor/a de la plantilla de personal laboral fijo",
-          "sistema": "concurso",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25789"
-    },
-    {
-      "provincia": "Castellón",
-      "ente": "Castelló de la Plana",
-      "plazas": [
-        {
-          "puesto": "6 plazas de Celador/a de colegio",
-          "sistema": "oposición",
-          "turno": "libre"
-        }
-      ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25883"
     }
   ],
   "araba": {
-    "estado": "sin_boletin"
+    "estado": "publicado",
+    "numero": 142,
+    "convocatorias": 0
   }
 }
