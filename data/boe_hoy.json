@@ -1,7 +1,129 @@
 {
   "fecha": "2026-12-12",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Alicante",
+      "ente": "Pedreguer",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Agente de la Policia Local",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26130"
+    },
+    {
+      "provincia": "Ourense",
+      "ente": "Verín",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Recursos Humanos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Administrativo/a de Recursos Humanos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a de Gestión Económica",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Dinamizador/a de Industrias Culturales",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Administrativo/a de Gestión Cultural",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26131"
+    },
+    {
+      "provincia": "Cantabria",
+      "ente": "Mazcuerras",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Operario/a de obras y servicios de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26132"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Las Palmas de Gran Canaria",
+      "plazas": [
+        {
+          "puesto": "5 plazas de Técnico/a Superior de Seguridad y Emergencias",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26134"
+    },
+    {
+      "provincia": "Granada",
+      "ente": "Motril",
+      "plazas": [
+        {
+          "puesto": "6 plazas de Bombero/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26136"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad de Islantilla",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Limpiador/a de Edificios Públicos de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26137"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad de Islantilla",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Especialista (Dirección Festival de Cine) de la plantilla de personal laboral fijo-discontinuo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26138"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Mancomunidad de Islantilla",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Auxiliares Administrativos/as",
+          "sistema": "concurso",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Coordinador/a de Mantenimiento y Obras de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26139"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
