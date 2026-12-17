@@ -1,7 +1,254 @@
 {
   "fecha": "2026-12-17",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Alicante",
+      "ente": "Relleu",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Operario/a de Limpieza de edificios e instalaciones municipales de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26437"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Cabildo Insular de Gran Canaria",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial/a de Explotación y Obras",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Oficial/a Primera de Mantenimiento de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a Especialista de Laboratorio de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26438"
+    },
+    {
+      "provincia": "Murcia",
+      "ente": "Molina de Segura",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar de Protección Civil",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Arquitecto/a Técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26439"
+    },
+    {
+      "provincia": "A Coruña",
+      "ente": "Ares",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Limpiador/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26440"
+    },
+    {
+      "provincia": "A Coruña",
+      "ente": "Ares",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Trabajador/a Social",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26441"
+    },
+    {
+      "provincia": "Toledo",
+      "ente": "Sonseca",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26442"
+    },
+    {
+      "provincia": "Zaragoza",
+      "ente": "Comarca Campo de Daroca",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Psicólogo/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Informador/a Turístico/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26443"
+    },
+    {
+      "provincia": "Albacete",
+      "ente": "La Roda",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Monitor/a de programas de juventud, encargado/a de la gestión del plan municipal de drogas de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26444"
+    },
+    {
+      "provincia": "Almería",
+      "ente": "Roquetas de Mar",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Oficial/a de Electricidad de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26445"
+    },
+    {
+      "provincia": "Bizkaia",
+      "ente": "Zeanuri",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Oficial de Oficios Varios de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26447"
+    },
+    {
+      "provincia": "Sevilla",
+      "ente": "Gines",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar Administrativo/a (Intervención)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Pollença",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Peones de limpieza de dependencias de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26449"
+    },
+    {
+      "provincia": "Soria",
+      "ente": "Ólvega",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Informador/a Turístico/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26450"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Palma",
+      "plazas": [
+        {
+          "puesto": "8 plazas de Ayudante/a de Personal de Oficios",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26451"
+    },
+    {
+      "provincia": "Málaga",
+      "ente": "Algarrobo",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Peón/a de servicios varios de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26452"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Aracena",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a Intervención Tesorería",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Arquitecto/a Técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Administrativo/a Personal",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26453"
+    },
+    {
+      "provincia": "Zaragoza",
+      "ente": "Caspe",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Subinspector/a de Policía Local",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26455"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Sedaví",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Conductor/a Notificador/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26456"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
