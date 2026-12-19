@@ -1,7 +1,276 @@
 {
   "fecha": "2026-12-19",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Alicante",
+      "ente": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+      "plazas": [
+        {
+          "puesto": "6 plazas de Agente de policía local",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26597"
+    },
+    {
+      "provincia": "Cáceres",
+      "ente": "Villanueva de la Vera",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial de Mantenimiento de Vías Públicas de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26598"
+    },
+    {
+      "provincia": "Pontevedra",
+      "ente": "A Lama",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Limpiador/a adscrita a la brigada de mantenimiento y limpieza de instalaciones y edificios públicos de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Jefe/a de Brigada adscrita al departamento de urbanismo, obras y servicios básicos de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26600"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Sant Cugat del Vallès",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Superior",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26604"
+    },
+    {
+      "provincia": "Burgos",
+      "ente": "Galbarros",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26605"
+    },
+    {
+      "provincia": "Murcia",
+      "ente": "Bullas",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a responsable de Actividades, Mantenimiento y Riesgos Laborales",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26606"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consejo Insular de Menorca",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Agente de Patrimonio Histórico",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "4 plazas de Monitor/a de integración",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Cocinero/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Arquitecto/a técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26607"
+    },
+    {
+      "provincia": "Granada",
+      "ente": "Almuñécar",
+      "plazas": [
+        {
+          "puesto": "5 plazas de Oficial de Primera de Medio Ambiente",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26608"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Andratx",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26609"
+    },
+    {
+      "provincia": "Jaén",
+      "ente": "Bailén",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar de Información",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26610"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Caldes de Montbui",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26611"
+    },
+    {
+      "provincia": "Tarragona",
+      "ente": "El Vendrell",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Psicólogo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26612"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "Almonaster la Real",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Deporte, Natación y Socorrismo Acuático",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26614"
+    },
+    {
+      "provincia": "Sevilla",
+      "ente": "Isla Mayor",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Peón/a de Limpieza de Edificios de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26615"
+    },
+    {
+      "provincia": "Huelva",
+      "ente": "San Juan del Puerto",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar Administrativo/a de Cultura",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26616"
+    },
+    {
+      "provincia": "Ourense",
+      "ente": "Mancomunidad Intermunicipal Voluntaria de O Ribeiro",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Operario/a servicios múltiples de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Psicólogo/a con funciones de Director/a del Centro de Información a la Mujer de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Trabajador/a Social de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Administrativo/a de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26617"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Sueca",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Integración Social",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26618"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Pájara",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Oficial de Primera/ Maquinista de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26619"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Sant Vicenç dels Horts",
+      "plazas": [
+        {
+          "puesto": "1 plaza de personal tecnico superior de administracion especial de arquitecto o arquitecta",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26620"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
