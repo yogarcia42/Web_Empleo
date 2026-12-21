@@ -1,7 +1,208 @@
 {
   "fecha": "2026-12-21",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Valencia",
+      "ente": "Torrent",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Conserje Instalaciones Deportivas de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26706"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Manlleu",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto/a técnico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26711"
+    },
+    {
+      "provincia": "Castellón",
+      "ente": "Benicarló",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial Fontanería",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Oficial Servicios",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Oficial Obra",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "4 plazas de Peón",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26712"
+    },
+    {
+      "provincia": "Ciudad Real",
+      "ente": "Mancomunidad de Servicios Gasset",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de redes de agua potable y saneamiento",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26715"
+    },
+    {
+      "provincia": "Lleida",
+      "ente": "Les Borges Blanques",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Administración General",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26716"
+    },
+    {
+      "provincia": "Jaén",
+      "ente": "La Carolina",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26717"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Consejo Insular de Ibiza",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Camarero/a limpiador/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26718"
+    },
+    {
+      "provincia": "Segovia",
+      "ente": "Aldea Real",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Operario/a de Servicios Múltiples de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26719"
+    },
+    {
+      "provincia": "Teruel",
+      "ente": "Comarca Comunidad de Teruel",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Trabajador/a Social de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26720"
+    },
+    {
+      "provincia": "Ciudad Real",
+      "ente": "Valdepeñas",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Oficial/a electricista",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26721"
+    },
+    {
+      "provincia": "Huesca",
+      "ente": "Biescas",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Administrativo/a en las entidades locales menores de Gavín, Piedrafita y Sobremonte",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26722"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Cornellà de Llobregat",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Superior de actividades Cultural - Coordinador/a de servicios de Interpretación Histórica",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a de Mediador/a Ciudadano/a de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26724"
+    },
+    {
+      "provincia": "Jaén",
+      "ente": "La Carolina",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial Primera Electricista",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26725"
+    },
+    {
+      "provincia": "Castellón",
+      "ente": "Moncofa",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Asesor/a jurídico/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26726"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Cornellà de Llobregat",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Superior de Ingeniero/a Industrial",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26727"
+    }
+  ],
   "araba": {
     "estado": "publicado",
     "numero": 147,
