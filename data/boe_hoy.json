@@ -1,7 +1,314 @@
 {
   "fecha": "2026-12-24",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Madrid",
+      "ente": "Velilla de San Antonio",
+      "plazas": [
+        {
+          "puesto": "4 plazas de Auxiliar Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27057"
+    },
+    {
+      "provincia": "Gipuzkoa",
+      "ente": "Zumarraga",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Deportes",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27060"
+    },
+    {
+      "provincia": "Islas Baleares",
+      "ente": "Santanyí",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27061"
+    },
+    {
+      "provincia": "Almería",
+      "ente": "Adra",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Conductor/a de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27062"
+    },
+    {
+      "provincia": "Toledo",
+      "ente": "Casarrubios del Monte",
+      "plazas": [
+        {
+          "puesto": "3 plazas de Auxiliar-Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27063"
+    },
+    {
+      "provincia": "Badajoz",
+      "ente": "Villafranca de los Barros",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial/a de Mantenimiento de Instalaciones Deportivas de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27065"
+    },
+    {
+      "provincia": "León",
+      "ente": "Sahagún",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Maestra/o de Escuela Infantil de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27066"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Entidad Municipal Descentralizada de Valldoreix",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Superior",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27067"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Albal",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a de Administración General",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27068"
+    },
+    {
+      "provincia": "Murcia",
+      "ente": "Águilas",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Psicólogo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27071"
+    },
+    {
+      "provincia": "Jaén",
+      "ente": "Pozo Alcón",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Monitores/as de Escuela Infantil de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27073"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "Galapagar",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial de Servicios Múltiples de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27074"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Polinyà",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Auxiliar de Informática",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Trabajador/a Social de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27075"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Vilanova i la Geltrú",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Oficial/a de primera (Carpintero/a) de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27076"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "Tres Cantos",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Gestión",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27077"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Vilanova de Sau",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Administración General de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27078"
+    },
+    {
+      "provincia": "Tarragona",
+      "ente": "Banyeres del Penedès",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27079"
+    },
+    {
+      "provincia": "Alicante",
+      "ente": "Alcoi/Alcoy",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Agente de Innovación",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Encargado/a de Conservatorio",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Profesor/a de Baile Español",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27081"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "San Fernando de Henares",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Prevención Riesgos Laborales",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27082"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Llíria",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Administración General de Recursos Humanos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a Superior Coordinador/a de Urbanismo (Arquitecto/a)",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "3 plazas de Mantenedor/a de la Brigada de Deportes",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "3 plazas de Peón/a de la Brigada de Obras",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27084"
+    },
+    {
+      "provincia": "Valencia",
+      "ente": "Alfarb",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar de policia local",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27086"
+    },
+    {
+      "provincia": "Madrid",
+      "ente": "San Martín de Valdeiglesias",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Gestor/a Administrativo/a Área Intervención",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27087"
+    },
+    {
+      "provincia": "Lleida",
+      "ente": "Bellver de Cerdanya",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Responsable biblioteca de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27088"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
