@@ -1,7 +1,128 @@
 {
   "fecha": "2026-12-26",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Santa Cruz de Tenerife",
+      "ente": "Cabildo Insular de Tenerife",
+      "plazas": [
+        {
+          "puesto": "8 plazas de Técnico/a de Grado Superior de Organización",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27246"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Pájara",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Bedel/Operario/a de colegio de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27247"
+    },
+    {
+      "provincia": "Cuenca",
+      "ente": "Fuentes",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Auxiliar Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27248"
+    },
+    {
+      "provincia": "Las Palmas",
+      "ente": "Cabildo Insular de Las Palmas de Gran Canaria",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Vigilante de Patrimonio",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27249"
+    },
+    {
+      "provincia": "Asturias",
+      "ente": "Carreño",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Oficial/a Palista de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27250"
+    },
+    {
+      "provincia": "Teruel",
+      "ente": "Comarca del Bajo Aragón",
+      "plazas": [
+        {
+          "puesto": "1 plaza de conductor/a del Transporte Social Adaptado de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27251"
+    },
+    {
+      "provincia": "Jaén",
+      "ente": "Mengíbar",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Sistemas de Información",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27252"
+    },
+    {
+      "provincia": "Santa Cruz de Tenerife",
+      "ente": "Cabildo Insular de Tenerife",
+      "plazas": [
+        {
+          "puesto": "6 plazas de Ingeniero/a de Caminos, Canales y Puertos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27253"
+    },
+    {
+      "provincia": "Lugo",
+      "ente": "Pol",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Trabajador/a social de la plantilla de personal laboral fijo",
+          "sistema": "concurso",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27254"
+    },
+    {
+      "provincia": "Zaragoza",
+      "ente": "Monreal de Ariza",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Personal de Limpieza de la plantilla de personal laboral fijo",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27255"
+    }
+  ],
   "araba": {
     "estado": "sin_boletin"
   }
