@@ -1,8 +1,10 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "estado": "sin_boe",
   "convocatorias": [],
   "araba": {
-    "estado": "sin_boletin"
+    "estado": "publicado",
+    "numero": 150,
+    "convocatorias": 0
   }
 }
