@@ -1,10 +1,129 @@
 {
-  "fecha": "2026-12-28",
-  "estado": "sin_boe",
-  "convocatorias": [],
+  "fecha": "2026-12-29",
+  "estado": "publicado",
+  "convocatorias": [
+    {
+      "provincia": "Barcelona",
+      "ente": "Vic",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Trabajador/a social",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27448"
+    },
+    {
+      "provincia": "Bizkaia",
+      "ente": "Arrigorriaga",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a en Igualdad",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27449"
+    },
+    {
+      "provincia": "Bizkaia",
+      "ente": "Arrigorriaga",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a de Gestión Cultural",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27450"
+    },
+    {
+      "provincia": "Barcelona",
+      "ente": "Badalona",
+      "plazas": [
+        {
+          "puesto": "2 plazas de Técnico/a de Administración General",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "2 plazas de Auxiliar Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a administración especial",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Arquitecto/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Arquitecto/a técnico/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Trabajador/a social",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Educador/a social",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a auxiliar de biblioteca",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a auxiliar",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Agente de rentas y exacciones",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a superior Disciplina y Sanciones",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Técnico/a superior Prevención de Riesgos Laborales",
+          "sistema": "oposición",
+          "turno": "libre"
+        },
+        {
+          "puesto": "1 plaza de Ordenanza de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27451"
+    },
+    {
+      "provincia": "Murcia",
+      "ente": "Cieza",
+      "plazas": [
+        {
+          "puesto": "6 plazas de Auxiliar Administrativo/a",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27452"
+    }
+  ],
   "araba": {
-    "estado": "publicado",
-    "numero": 150,
-    "convocatorias": 0
+    "estado": "sin_boletin"
   }
 }
