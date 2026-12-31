@@ -1,77 +1,98 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "estado": "publicado",
   "convocatorias": [
     {
-      "provincia": "Murcia",
-      "ente": "Cartagena",
+      "provincia": "León",
+      "ente": "Ponferrada",
       "plazas": [
         {
-          "puesto": "4 plazas de Auxiliar Técnico/a de Turismo",
-          "sistema": "concurso-oposición",
+          "puesto": "1 plaza de Oficial de Oficios",
+          "sistema": "oposición",
           "turno": "libre"
         },
         {
-          "puesto": "1 plaza de Auxiliar Técnico/a de Laboratorio",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "3 plazas de Auxiliar Técnico/a de Juventud",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "8 plazas de Educador/a Social",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "9 plazas de Trabajador/a Social",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "2 plazas de Técnico/a de Orientación Laboral",
-          "sistema": "concurso-oposición",
-          "turno": "libre"
-        },
-        {
-          "puesto": "1 plaza de Técnico/a Superior de Laboratorio",
-          "sistema": "concurso-oposición",
+          "puesto": "1 plaza de Oficial de Oficios de la plantilla de personal laboral fijo",
+          "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27577"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27643"
     },
     {
-      "provincia": "Girona",
-      "ente": "Portbou",
+      "provincia": "León",
+      "ente": "Ponferrada",
       "plazas": [
         {
-          "puesto": "1 plaza de Técnico/a Coordinador/a",
+          "puesto": "4 plazas de Administrativo/a",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27644"
+    },
+    {
+      "provincia": "Córdoba",
+      "ente": "Cabra",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Técnico/a Auxiliar de Informática",
           "sistema": "concurso-oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27579"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27645"
     },
     {
-      "provincia": "Valencia",
-      "ente": "Quart de Poblet",
+      "provincia": "Córdoba",
+      "ente": "Cardeña",
       "plazas": [
         {
-          "puesto": "7 plazas de Administrativo/a",
-          "sistema": "concurso",
+          "puesto": "2 plazas de Auxilar Administrativo/a",
+          "sistema": "oposición",
           "turno": "libre"
         }
       ],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27581"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27647"
+    },
+    {
+      "provincia": "Tarragona",
+      "ente": "El Vendrell",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Tecnico/a Servicios Económicos",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27648"
+    },
+    {
+      "provincia": "Santa Cruz de Tenerife",
+      "ente": "Granadilla de Abona",
+      "plazas": [
+        {
+          "puesto": "5 plazas de Policía Local",
+          "sistema": "oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27649"
+    },
+    {
+      "provincia": "Tarragona",
+      "ente": "La Nou de Gaià",
+      "plazas": [
+        {
+          "puesto": "1 plaza de Arquitecto",
+          "sistema": "concurso-oposición",
+          "turno": "libre"
+        }
+      ],
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27650"
     }
   ],
   "araba": {
-    "estado": "publicado",
-    "numero": 151,
-    "convocatorias": 0
+    "estado": "sin_boletin"
   }
 }
